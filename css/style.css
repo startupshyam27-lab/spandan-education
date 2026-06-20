@@ -893,7 +893,7 @@ input, select, textarea {
 
 /* 9. RESULTS & ACHIEVEMENTS */
 .achievements-section {
-    background-image: url('assets/classroom.png');
+    background-image: url('../assets/classroom.png');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
